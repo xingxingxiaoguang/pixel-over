@@ -1,0 +1,1 @@
+class_name PixelOverParticle2D extends PixelOverNode2D

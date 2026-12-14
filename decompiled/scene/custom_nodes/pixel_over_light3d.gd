@@ -1,0 +1,1 @@
+class_name PixelOverLight3D extends PixelOverNode3D

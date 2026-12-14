@@ -1,0 +1,1 @@
+class_name PixelOverImage3D extends PixelOverVisual3D

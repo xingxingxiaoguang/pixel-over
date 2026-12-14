@@ -1,0 +1,1 @@
+class_name PixelOverCamera3D extends PixelOverNode3D

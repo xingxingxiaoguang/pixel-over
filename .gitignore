@@ -1,0 +1,28 @@
+# Never commit PixelOver binaries, PCK archives, imported binary resources or
+# third-party sample models.
+*.pck
+*.dylib
+*.so
+*.dll
+*.exe
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.vox
+*.scn
+*.res
+*.ctex
+*.import
+*.remap
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ico
+*.icns
+*.fontdata
+*.dat
+*.binary
+*.bin
